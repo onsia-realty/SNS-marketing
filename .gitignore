@@ -1,0 +1,29 @@
+# 비밀정보 (절대 커밋 금지)
+.env
+*.token
+*.secret
+
+# 생성물·로그·입력물 (개인정보/대용량 가능) — 내용은 무시, 폴더 구조(.gitkeep)는 유지
+inbox/*
+drafts/*
+approved/*
+output/*
+logs/*
+!inbox/.gitkeep
+!drafts/.gitkeep
+!approved/.gitkeep
+!output/.gitkeep
+!logs/.gitkeep
+
+# 영상 분석 임시
+.watch/
+
+# Node / Next.js
+node_modules/
+npm-debug.log*
+.next/
+next-env.d.ts
+
+# OS / 에디터
+.DS_Store
+Thumbs.db

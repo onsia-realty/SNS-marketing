@@ -1,0 +1,22 @@
+{
+  "name": "sns-marketing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "부동산 구인구직 SNS 마케팅 자동화 (Claude Code 스킬 기반 + 운영 대시보드)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "threads:token": "node lib/threads-client.js exchange-token",
+    "threads:text": "node lib/threads-client.js text",
+    "threads:post": "node lib/threads-client.js post"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
