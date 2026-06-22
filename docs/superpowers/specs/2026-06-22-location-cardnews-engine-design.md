@@ -21,7 +21,7 @@
 품질 게이트 = "사람이 보고 '톤·구조 OK, 소재만 바꿔 양산 가능'이라 판단".
 
 ### 엔진 전체 흐름은 발행까지 그린다 (종착점)
-콘텐츠는 중간 산출물이고 **종착점은 Threads 자동 발행(`@onsi.arealty`)**. 단 발행 연결은 첫 슬라이스의 품질 확정 + 이미지 호스팅 해결 이후.
+콘텐츠는 중간 산출물이고 **종착점은 Threads 자동 발행(`@onsia.realty`)**. 단 발행 연결은 첫 슬라이스의 품질 확정 + 이미지 호스팅 해결 이후.
 
 ### 명시적 제외 / 향후
 - 영상 자동화(드론샷/TTS/자막)
@@ -88,7 +88,7 @@ inbox/<지역>/brief.md + then.png/now.png
   │
   ▼ 사람 검토·수정 → approved/<지역>/      ← ★ 첫 슬라이스의 끝 (품질 게이트)
   │
-  ▼ (향후) [threads-publish]  메인 본문 + 리플라이 체인 발행 → @onsi.arealty
+  ▼ (향후) [threads-publish]  메인 본문 + 리플라이 체인 발행 → @onsia.realty
   ▼ (향후) /loop              approved 큐 간격 발행 → logs/
 ```
 
@@ -129,7 +129,7 @@ inbox/<지역>/brief.md + then.png/now.png
 
 ## 8. 발행 (종착점, 향후)
 
-- 대상 계정 `@onsi.arealty`(신생·0 팔로워) → 0부터 키운다.
+- 대상 계정 `@onsia.realty`(신생·0 팔로워) → 0부터 키운다.
 - **기술 제약**: Threads/IG 이미지 게시는 공개 접근 `image_url` 필요(로컬 PNG 직접 업로드 불가) → **이미지 호스팅 선결**.
 - 리플라이 체인 = 카드별 설명·실거래가 **출처 링크** 운반체(신뢰도↑) + 마지막 CTA.
 - 발행 로직은 기존 `threads-publish` 재사용, `/loop`로 간격 발행.
@@ -164,7 +164,7 @@ inbox/<지역>/brief.md + then.png/now.png
 
 1. **이번**: 첫 수직 슬라이스(문정역, 승인까지) — 본 스펙.
 2. B 타임라인 템플릿 추가(같은 데이터).
-3. 발행 연결: 이미지 호스팅 + `threads-publish`(@onsi.arealty) + `/loop`.
+3. 발행 연결: 이미지 호스팅 + `threads-publish`(@onsia.realty) + `/loop`.
 4. 데이터 자동수집(researcher 자동화) → 소재 양산.
 5. 영상 자동화(드론샷/TTS).
 6. 헤르메스 24/7 + 온시아 직원 에이전트(무인 운영).
