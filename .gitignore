@@ -29,3 +29,12 @@ next-env.d.ts
 Thumbs.db
 
 .superpowers/
+
+# 대용량 생성 미디어 (로컬 보관, GitHub 제외 — 재생성 가능)
+*.mp4
+*.mov
+Capture_*.png
+video/work/
+video/output/
+video/chk/
+**/__pycache__/
