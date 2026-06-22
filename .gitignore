@@ -27,3 +27,5 @@ next-env.d.ts
 # OS / 에디터
 .DS_Store
 Thumbs.db
+
+.superpowers/
